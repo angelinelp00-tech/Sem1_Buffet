@@ -1,0 +1,6 @@
+x = int(4)
+y = int(2)
+z = int(x * y)
+print("Your first number is: " + str(x))
+print("Your second number is: " + str(y))
+print("Your answer is: " + str(z))

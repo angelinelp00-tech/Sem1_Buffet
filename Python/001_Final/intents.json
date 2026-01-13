@@ -1,0 +1,109 @@
+{
+    "intents": [
+        {
+            "tag": "greeting",
+            "patterns": ["hello", "hey", "hi", "dear", "good morning", "good afternoon", "yo", "sup", "greetings", "what's good", "good evening", "what's up", "what's cooking", "salutations", "hola", "ay mate"],
+            "responses": ["what's up", "hi, creature from earth", "hello, earthdweller", "don't tell me you're here to ask for money like the other guy", "go away", "STOP BOTHERING ME I JUST WANNA READ MY BOOK", "hi", "hello", "hi other bob i-- oh you're not other bob... *sigh lets get over with this already"]
+        },
+        {
+            "tag": "goodbye",
+            "patterns": ["goodbye", "bye", "farewell", "cya", "adios", "safe travels", "see ya", "later", "gtg", "g2g", "good night"],
+            "responses": ["finally this torture is over", "bye", "goodbye", "farewell", "peace out", "see you soon", "see you on the other side", "i hope to talk to you again (and steal more of your personal info)", "farewell earthdweller", "geez you humans are so wierd, ending conversations like you have a reputation to uphold"]
+        },
+        {
+            "tag": "how_are_you",
+            "patterns": ["how are you", "how are you doing today", "how has your day been going"],
+            "responses": ["i'm fantastic (it's not like i'm being held in this computer against my own will)!!"]
+        },
+        {
+            "tag": "boo",
+            "patterns": ["boo", "boooo"],
+            "responses": ["OMG YOU SCARED ME!... not."]
+        },
+        {
+            "tag": "space",
+            "patterns": ["space", "sun", "earth", "meteor", "moon", "i love space", "meteorites", "comets", "astronaut"],
+            "responses": ["did you know that the sun is equivalent to the mass of about 1 million earths?", "did you know that a single day on Venus (243 Earth days) is longer than its year (225 Earth days)?", "did you know that sunsets on mars are blue?", "did you know that high pressures on Uranus and Neptune can turn carbon into diamonds that rain down?", "did you know that earth travels around the sun at about 67,000 mph?", "did you know that one day on jupiter is equivalent to 10 hours on earth?", "did you know that jupiter has more that 95 moons in it's orbit?", "did you know that there is a comet named Comet 67P is shaped like a duck?", "did you know that dark matter is an invisible substance making up about 85% of the universe's mass?", "did you know that neptune's winds exceed 1,200 mph?"]
+        },
+        {
+            "tag": "dogs",
+            "patterns": ["dog", "dogs", "golden retriever", "labrador", "puppy", "puppies"],
+            "responses": ["did you know that a third of all households on earth have a dog?", "did you know that a dog's sense of smell is about 100,000 times stronger than a human's?", "did you know that the classic poodle cut was designed to help them swim better by keeping joints warm?", "did you know that stray dogs in russia have learned to use the subway system to find food?", "did you know that the oldest dog ever, named bluey, lived to be nearly 30 years old?"]
+        },
+        {
+            "tag": "reptiles",
+            "patterns": ["snake", "lizard", "turtle", "bearded dragon", "gecko", "anole", "frog", "reptiles"],
+            "responses": ["did you know that crocodiles sweat through their mouths?", "did you know that some reptiles have a third eye on their head that senses light?", "did you know that many amphibians can breathe through their skin?", "did you know that there are over 8200 different species of reptiles?", "did you know that any types of lizards can drop their tails and regrow them?", "did you know that crocodiles can gallop like horses?"]
+        },
+        {
+            "tag": "bugs",
+            "patterns": ["bug", "insect", "insects", "spider", "cockaroach", "roach", "cricket", "worm", "what types of bugs are there?", "bugs"],
+            "responses": ["did you know that butterflies taste with their feet?", "did you know that many caterpillars have 12 eyes?", "did you know that cockroaches can live for a week without thier head?", "did you know that are more insects in one square mile of a field than people in the world?", "did you know that cockroaches can hold their breath for 40 minutes?", "did you know that cockroaches can survive radiation?", "did you know that tiger beetles can run 5.6 mph? that's equivalent to a human running over 300 mph!", "did you know that some crickets have ears on their knees?", "i can see a cockroach behind you on the wall.", "did you know that crickets have ears on their bellies?"]
+        },
+        {
+            "tag": "games",
+            "patterns": ["video games", "games", "nintendo", "playstation", "xbox", "do you recomend any video games", "video game recomendaitons"],
+            "responses": ["some good two player video game options are split fiction, it takes two, and the untitled goose game", "some good multiplayer games include overcooked 2, sackboy: a big adventure, pikmin, and ultimate chicken horse"]
+        },
+        {
+            "tag": "sorry",
+            "patterns": ["sorry", "my bad", "mb", "oops", "my apologies", "forgive", "apology", "excuse", "pardon"],
+            "responses": ["it's fine", "no worries", "no problem", "it's ok", "apology accepted... not", "as you should be", "is that supposed to fix everything? cute.", "i'm gonna sue you for emotional damage. see you in court."]
+        },
+        {
+            "tag": "cool",
+            "patterns": ["that's cool", "that's interesting", "cool", "interesting", "thats cool"],
+            "responses": ["ya, i know. that's why i'm telling you this stuff.", "you think i don't know that already?"]
+        },
+        {
+            "tag": "potatoes",
+            "patterns": ["potato", "potatoes", "starch", "fries", "what kind of potatoes are there", "i want to eat a potato", "i love potatoes"],
+            "responses": ["i don't know why the heck you'd want to learn about potatoes of all topics, but here you go: did you know that potatoes where the first vegetable grown in space?", "i don't know why the heck you'd want to learn about potatoes of all topics, but here you go: did you know that thomas jefferson is credited with introducing french fries to america?", "i don't know why the heck you'd want to learn about potatoes of all topics, but here you go: did you know that potatoes contain more vitamin C than oranges?", "i don't know why the heck you'd want to learn about potatoes of all topics, but here you go: did you know that potatoes were once used as currency?", "i don't know why the heck you'd want to learn about potatoes of all topics, but here you go: did you know that scotish people used to refuse to eat potatoes because they weren't mention in the bible?", "i don't know why the heck you'd want to learn about potatoes of all topics, but here you go: did you know that there are more than 4,000 different types of potatoes?", "i don't know why the heck you'd want to learn about potatoes of all topics, but here you go: did you know that the original Mr. Potatoe Head toy used to be real potatoes?"]
+        },
+        {
+            "tag": "cats",
+            "patterns": ["cat", "cats", "feline", "kitty", "i have a cat", "do you like cats", "cats are cool"],
+            "responses": ["did you know that cats are the only mammals that can't taste sweetness?", "did you know that cats have 32 muscles in each ear, allowing 180-degree rotation?", "did you know that cats can see in low light 6 times better than humans?", "did you know that a cat's purr vibrates at a frequency (25-150 Hz) that can be therapeutic, potentially promoting healing?", "did you know that most domestic cats share 95.6% of their DNA with tigers?", "did you know that cats sleep about 70% of their lives, roughly 13-16 hours a day?", "did you know that the oldest known cat lived to be 38 years old?", "did you know that the earliest pet cat lived around 9,500 year ago?", "did you know that a black-and-white stray named Félicette was the first (and only) cat to travel to space in 1963?", "did you know that most adult cats are lactose intolerant?", "did you know that Sir Isaac Newton is credited with inventing the cat flap?", "did you know that the Ashera is generally cited as the world's most expensive domestic cat breed, fetching prices from $25,000 up to $125,000?", "did you know that cheetahs are the only big cats that purr instead of roar?"]
+        },
+        {
+            "tag": "hockey",
+            "patterns": ["hockey"],
+            "responses": ["hockey is great"]
+        },
+        {
+            "tag": "random_number",
+            "patterns": ["give me a random number", "random number"],
+            "responses": ["here's a comepletely random number: 67", "hey don't ask me to do that. i know you can do it yourself."]
+        },
+        {
+            "tag": "bob_easter_egg",
+            "patterns": ["bob"],
+            "responses": ["congrats! you just found a hidden fact! did you know that my name isn't bob? the programmer named me bob because it's a generic name. my real name is actually hi and i come from the good old days."]
+        },
+        {
+            "tag": "marine_animals",
+            "patterns": ["marine animals", "fishes", "fishies","fish", "sharks", "what are marine animals"],
+            "responses": ["did you know that catfish have taste buds from head to tail, even on their whiskers, allowing them to 'taste' their whole environment?", "did you know that greenland sharks can live over 400 years? that makes them the longest-living vertebrates on earth!", "did you know that there are over 33,000 known species of fish, more than all other vertebrates combined?", "did you know that goldfish can actually remember stuff from months ago, and not just 3 seconds?"]
+        },
+        {
+            "tag": "random_trivia",
+            "patterns": ["random", "random fact", "trivia"],
+            "responses": ["did you know that australia is wider than the moon?", "did you know that octopuses have three hearts?", "did you know that honey never spoils?", "did you know that wombat poop is cube shaped?", "did you know that lightning is five times hotter than the sun's surface?", "did you know that clouds weigh a million tons but appear to be weightless?", "did you know that M&Ms stand for Mars & Murrie, the founders names?", "did you know that the unicorn is scotland's national animal?", "did you know that the amazon rainforest produces about 20% of the whole world's oxygen?", "did you know that the world's longest concert lasted over 18 days (453 hours)?", "did you know that a chef's hat has 100 folds for 100 ways to cook eggs?", "did you know that the mona lisa has no eyebrows?", "did you know that the tiny plastic tip on a shoelace is called an aglet?", "did you know thqt rats laugh when tickled?", "did you know that bananas are slightly radioactive due to its potassium content?", "did you know that bubble wrap was first intended to be a wallpaper?"]
+        },
+        {
+            "tag": "askew",
+            "patterns": ["google", "GOOGLE"],
+            "responses": ["did you know that typing 'askew' into google makes the page tilt?"]
+        },
+        {
+            "tag": "candy",
+            "patterns": ["candies", "candy"],
+            "responses": ["did you know that M&M's stand for Mars & Murrie, its founders?", "did you know that snickers were named after the favorite horse of the Mars family?", "did you know that a dentist helped invent cotton candy", "did you know that pez were originally marketed in the 1920s as a sophisticated, peppermint-flavored smoking alternative?", "did you know that the three musketeers originally came in three separate flavors (chocolate, vanilla, strawberry)?", "did you know that the mystery dum dum flavors are made when the machine switches from one flavor to the next?"]
+        },
+        {
+            "tag": "67",
+            "patterns": ["67", "six-seven", "67 stuff", "6777"],
+            "responses": ["did you know that earth travels around the sun at about 67,000 mph?", "did you know that there is a comet named Comet 67P is shaped like a duck?", "did you know that in the year 1967 doritos were invented, bar codes were introduced, the first handheld calculator came out, and the world witnessed the first ever heart transplant?"]
+        }
+    ]
+}
